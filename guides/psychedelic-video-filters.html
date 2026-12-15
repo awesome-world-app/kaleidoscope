@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#000000">
+<title>Psychedelic Video Filters for iPhone — 20 Colour Effects Over 113 Lenses</title>
+<meta name="description" content="Stack a colour effect on a live kaleidoscope lens for full psychedelia on iPhone: all 20 presets explained, which pair with which geometry, and what the app deliberately leaves out.">
+<link rel="canonical" href="https://awesome-world-app.github.io/kaleidoscope/guides/psychedelic-video-filters.html">
+<meta property="og:title" content="Psychedelic Video Filters for iPhone — 20 Colour Effects Over 113 Lenses">
+<meta property="og:description" content="Stack a colour effect on a live kaleidoscope lens for full psychedelia on iPhone: all 20 presets explained, which pair with which geometry, and what the app deliberately leaves out.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://awesome-world-app.github.io/kaleidoscope/guides/psychedelic-video-filters.html">
+<meta property="og:image" content="https://awesome-world-app.github.io/kaleidoscope/assets/screenshot-1.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/icon.png">
+<link rel="alternate" type="text/plain" href="../llms.txt" title="Plain-text summary for AI agents">
+<link rel="stylesheet" href="../css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "Psychedelic filters for videos", "description": "Stack a colour effect on a live kaleidoscope lens for full psychedelia on iPhone: all 20 presets explained, which pair with which geometry, and what the app deliberately leaves out.", "totalTime": "PT4M", "tool": [{"@type": "HowToTool", "name": "Kaleidoscope: Camera & Photo (iOS app)"}], "supply": [{"@type": "HowToSupply", "name": "An iPhone or iPad on iOS 16.6 or later"}], "step": [{"@type": "HowToStep", "name": "Choose the geometry first.", "text": "Colour is the easier decision to change later; the lens determines the composition. Open a module and settle the lens before touching FX."}, {"@type": "HowToStep", "name": "Open the FX strip.", "text": "The button shows the number of the active effect, or a wand when there is none. The first cell is &quot;no effect&quot; — a visible choice rather than an absence."}, {"@type": "HowToStep", "name": "Read the thumbnails as colour, not as composition.", "text": "Each cell shows your current source with that effect applied and no lens, frozen on one frame. That is intentional: an effect is about colour, and a moving thumbnail tells you nothing about colour."}, {"@type": "HowToStep", "name": "Try one transformative preset against one graded one.", "text": "Solarize versus Cinema on the same frame will tell you quickly which direction the clip wants to go."}, {"@type": "HowToStep", "name": "Check it at feed size.", "text": "Heavily posterised or solarised frames can read as compression damage once a platform re-encodes them. If in doubt, step back one preset."}, {"@type": "HowToStep", "name": "Let each module keep its own effect.", "text": "The choice is saved per module, so Kaleidoscope can live on Pastel while Tunnel stays on Infrared."}, {"@type": "HowToStep", "name": "Record.", "text": "Nothing extra happens at save time — the colour is already in the frame you are looking at."}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do colour effects slow the app down?", "acceptedAnswer": {"@type": "Answer", "text": "No. All 20 are single-pass and read only the pixel they are writing, so they share the same pipeline as the geometry and never build a new one. Switching effects does not even recompile a shader."}}, {"@type": "Question", "name": "Can I adjust the strength of an effect?", "acceptedAnswer": {"@type": "Answer", "text": "Not as a slider — each one is a fixed set of values. The sliders in Setting control geometry: crop, rotation, texture spin, travel speed, density and borders, depending on the module."}}, {"@type": "Question", "name": "Are the effects applied to photos as well as video?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, identically. Photo, video and preview all read the same rendered texture, which is why there is no surprise at save time."}}, {"@type": "Question", "name": "Which effect looks most like film?", "acceptedAnswer": {"@type": "Answer", "text": "Cinema for a graded look, Grain for texture, Fade for a washed print. Combining them is not possible — one effect at a time."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Kaleidoscope: Camera & Photo", "item": "https://awesome-world-app.github.io/kaleidoscope/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://awesome-world-app.github.io/kaleidoscope/#guides"}, {"@type": "ListItem", "position": 3, "name": "Filters", "item": "https://awesome-world-app.github.io/kaleidoscope/guides/psychedelic-video-filters.html"}]}</script>
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <a class="brand" href="../index.html"><img src="../assets/icon.png" alt="Kaleidoscope: Camera &amp; Photo icon" onerror="this.outerHTML='<span class=brand-mark></span>'"> Kaleidoscope</a>
+    <div class="links">
+      <a href="../index.html#modules">Modules</a>
+      <a href="../index.html#guides">Guides</a>
+      <a href="../index.html#faq">FAQ</a>
+    </div>
+    <a class="btn small" href="https://apps.apple.com/us/app/kaleidoscope-camera-photo/id6473702153">Download free</a>
+  </div>
+</nav>
+<article class="article">
+  <div class="wrap">
+    <p class="crumb"><a href="../index.html">Home</a> / <a href="../index.html#guides">Guides</a> / Filters</p>
+    <span class="eyebrow">Filters guide</span>
+    <h1>Psychedelic filters for videos</h1>
+    <p>In this app, colour and geometry are two separate axes that meet in one frame. The lens decides how the image is cut, mirrored and repeated; the colour effect decides what the result looks like after that. Neither knows about the other, which is why any of the 20 colour presets can sit on any of the 113 lenses without a performance cost.</p>
+    <p>That independence is the practical point of this guide. "Psychedelic" is rarely a single setting — it is usually a geometry that repeats and a palette that stops being realistic, chosen separately.</p>
+    <div class="callout"><p><strong>Quick answer:</strong> Pick the geometry first with <strong>Lens</strong>, then tap <strong>FX</strong> and choose one of 20 colour effects. All 20 are single-pass and pixel-local, so adding one costs nothing in frame rate. The first cell is &quot;no effect&quot;, and the choice is remembered per module.</p></div>
+    <h2>The 20 effects, grouped by what they do</h2>
+    <ul>
+      <li><strong>Graded, still realistic:</strong> <em>Warm</em>, <em>Cool</em>, <em>Cinema</em>, <em>Golden</em>, <em>Fade</em>, <em>Bleach</em>, <em>Pastel</em>. These shift mood without breaking the image — the ones to use when the geometry is already doing the heavy lifting.</li>
+      <li><strong>Monochrome:</strong> <em>Mono</em>, <em>Noir</em>, <em>Sepia</em>. The rescue option when a multiplied source turns into a colour fight.</li>
+      <li><strong>Saturated:</strong> <em>Pop</em>, <em>Neon</em>, <em>Duotone</em>. The social-feed palette; <em>Duotone</em> maps the whole image onto two colours, which suits graphic tilings.</li>
+      <li><strong>Transformative:</strong> <em>Negative</em>, <em>Posterize</em>, <em>Solarize</em>, <em>Infrared</em>, <em>Isolate</em>. These change what the footage <em>is</em>. <em>Solarize</em> and <em>Infrared</em> are the two most associated with psychedelic film; <em>Isolate</em> keeps one hue and drains the rest, which works well on neon at night.</li>
+      <li><strong>Texture:</strong> <em>Grain</em>, <em>Vignette</em>. Analogue weight, useful for taking the digital edge off a very clean render.</li>
+    </ul>
+    <h2>Pairings that work</h2>
+    <p><strong>Kaleidoscope + <em>Solarize</em></strong> — the inverted highlights fall along the mirror lines, so the sector edges glow. The single most "1967 poster" combination in the app.</p>
+    <p><strong>Tunnel + <em>Infrared</em></strong> — the pipe is lit from the camera, and false colour turns that lighting gradient into something closer to a thermal image than a photograph.</p>
+    <p><strong>Mosaic or Patterns + <em>Duotone</em></strong> — flat tilings plus two colours read as print design rather than as video.</p>
+    <p><strong>Spinners + <em>Neon</em></strong> — petals fly against black, and saturated colour against black is what makes the construction read at a glance.</p>
+    <p><strong>Lattice + <em>Mono</em></strong> — the layered grids rely on depth, and stripping the colour lets the parallax carry the frame on its own.</p>
+    <h2>What the app deliberately does not include</h2>
+    <p>Three effects people ask for are absent, for one shared reason: they need more than one pass over the frame, and the whole pipeline is built so the preview, the photo and the recording read a single texture in a single command buffer.</p>
+    <p><strong>Bloom</strong> and <strong>glow</strong> need a threshold pass, a blur and a composite. <strong>Chromatic aberration</strong> needs three offset samples. All three would break the guarantee that the file equals the preview — which is the one promise the app is built around. The 20 that are there are pixel-local by design.</p>
+    <h2>Step by step</h2>
+    <ol>
+      <li><strong>Choose the geometry first.</strong> Colour is the easier decision to change later; the lens determines the composition. Open a module and settle the lens before touching <strong>FX</strong>.</li>
+      <li><strong>Open the FX strip.</strong> The button shows the number of the active effect, or a wand when there is none. The first cell is &quot;no effect&quot; — a visible choice rather than an absence.</li>
+      <li><strong>Read the thumbnails as colour, not as composition.</strong> Each cell shows your current source with that effect applied and no lens, frozen on one frame. That is intentional: an effect is about colour, and a moving thumbnail tells you nothing about colour.</li>
+      <li><strong>Try one transformative preset against one graded one.</strong> <em>Solarize</em> versus <em>Cinema</em> on the same frame will tell you quickly which direction the clip wants to go.</li>
+      <li><strong>Check it at feed size.</strong> Heavily posterised or solarised frames can read as compression damage once a platform re-encodes them. If in doubt, step back one preset.</li>
+      <li><strong>Let each module keep its own effect.</strong> The choice is saved per module, so <strong>Kaleidoscope</strong> can live on <em>Pastel</em> while <strong>Tunnel</strong> stays on <em>Infrared</em>.</li>
+      <li><strong>Record.</strong> Nothing extra happens at save time — the colour is already in the frame you are looking at.</li>
+    </ol>
+    <h2>Common mistakes</h2>
+    <ul>
+      <li><strong>Stacking a loud effect on a loud geometry.</strong> Eighteen petals plus <em>Neon</em> plus fast rotation is three maximal choices at once. Pick one to be the loud one.</li>
+      <li><strong>Judging an effect on a texture.</strong> The built-in textures are abstract and take colour beautifully. Your actual subject may not — check the effect on the real source before committing.</li>
+      <li><strong>Looking for bloom or glow.</strong> They are not there, and not by oversight: they need a second pass, which would break the guarantee that the saved file matches the preview exactly.</li>
+      <li><strong>Forgetting the effect is still on.</strong> It is remembered per module, so a clip shot a week later in the same module arrives already graded. The FX button shows the number for this reason.</li>
+    </ul>
+    <h2>Questions</h2>
+    <div class="faq">
+      <details><summary>Do colour effects slow the app down?</summary><p>No. All 20 are single-pass and read only the pixel they are writing, so they share the same pipeline as the geometry and never build a new one. Switching effects does not even recompile a shader.</p></details>
+      <details><summary>Can I adjust the strength of an effect?</summary><p>Not as a slider — each one is a fixed set of values. The sliders in <strong>Setting</strong> control geometry: crop, rotation, texture spin, travel speed, density and borders, depending on the module.</p></details>
+      <details><summary>Are the effects applied to photos as well as video?</summary><p>Yes, identically. Photo, video and preview all read the same rendered texture, which is why there is no surprise at save time.</p></details>
+      <details><summary>Which effect looks most like film?</summary><p><em>Cinema</em> for a graded look, <em>Grain</em> for texture, <em>Fade</em> for a washed print. Combining them is not possible — one effect at a time.</p></details>
+    </div>
+    <div class="callout">
+      <p><strong>Try it now — free.</strong> The Kaleidoscope module and your first five saves cost nothing, and there is no account to make. Works offline on iOS 16.6 or later.</p>
+      <p style="margin-top:16px"><a class="store" href="https://apps.apple.com/us/app/kaleidoscope-camera-photo/id6473702153"><img src="../assets/app-store-badge.svg" alt="Download on the App Store" onerror="this.outerHTML='<span class=store__text>Download on the App&amp;nbsp;Store</span>'"></a></p>
+    </div>
+    <h2>Good to know</h2>
+    <p>The app records video <strong>without sound</strong> — there is no microphone in it at all, so music goes on afterwards. It is a camera, not an editor: no timeline, no trimming, no captions. iPhone and iPad only, iOS 16.6 or later. Everything renders on the device, so none of your footage is uploaded anywhere.</p>
+    <div class="related">
+      <h2>Related guides</h2>
+      <ul>
+        <li><a href="trippy-video-effects-iphone.html">Trippy video effects on iPhone</a></li>
+        <li><a href="music-video-visuals-app.html">Music video visuals and B-roll</a></li>
+        <li><a href="kaleidoscope-video-tiktok.html">How to make a kaleidoscope video for TikTok</a></li>
+      </ul>
+    </div>
+  </div>
+</article>
+<footer>
+  <div class="wrap">
+    <p class="legal"><a href="../index.html">Kaleidoscope Camera</a> · <a href="https://apps.apple.com/us/app/kaleidoscope-camera-photo/id6473702153">Kaleidoscope: Camera &amp; Photo on the App Store</a> · <time datetime="2026-12-15">Updated 2026-12-15</time> · © 2026 Awesome World · Serhii Rymar. <a href="../llms.txt">Plain-text summary for AI agents</a>. Apple, the Apple logo and App Store are trademarks of Apple Inc.</p>
+  </div>
+</footer>
+</body>
+</html>

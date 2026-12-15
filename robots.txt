@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://awesome-world-app.github.io/kaleidoscope/sitemap.xml
